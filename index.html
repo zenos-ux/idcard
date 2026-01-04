@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FIKYSVN GANTENG | OFFICIAL</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        /* Animasi Background */
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Animasi Geser Warna Teks */
+        @keyframes textShine {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        body { 
+            background: linear-gradient(-45deg, #000000, #1a0b2e, #090909, #2e1065);
+            background-size: 400% 400%;
+            animation: gradientBG 15s ease infinite;
+            font-family: 'Plus Jakarta Sans', sans-serif; 
+            color: #fff; 
+            display: flex; 
+            justify-content: center; 
+            align-items: center; 
+            min-height: 100vh; 
+            margin: 0; 
+        }
+
+        .bento-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; max-width: 480px; width: 100%; padding: 20px; }
+        
+        a { text-decoration: none !important; color: inherit !important; }
+
+        .card { 
+            background: rgba(13, 13, 13, 0.8); 
+            backdrop-filter: blur(10px);
+            border-radius: 38px; 
+            padding: 24px; 
+            border: 1px solid rgba(255, 255, 255, 0.05); 
+            position: relative; 
+            overflow: hidden; 
+            display: block;
+            transition: transform 0.2s ease;
+        }
+        .card:active { transform: scale(0.96); }
+
+        .card-hero { grid-column: span 4; background: linear-gradient(135deg, rgba(46, 16, 101, 0.6) 0%, rgba(13, 13, 13, 0.9) 60%); padding: 40px 30px; }
+        .profile-img { width: 85px; height: 85px; background: #222; border-radius: 28px; border: 2px solid #a78bfa; object-fit: cover; }
+        
+        /* Nama Toko dengan Efek Warna Gerak */
+        .name-title { 
+            font-size: 2.8rem; 
+            font-weight: 800; 
+            line-height: 0.9; 
+            letter-spacing: -0.05em; 
+            margin-top: 20px;
+            background: linear-gradient(to right, #ffffff, #a78bfa, #f472b6, #ffffff);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: textShine 4s linear infinite;
+        }
+        
+        /* Teks Layanan dengan Efek Warna Gerak */
+        .sub-title { 
+            font-size: 1.1rem; 
+            font-weight: 700; 
+            letter-spacing: 0.01em; 
+            margin-top: 5px; 
+            display: block;
+            background: linear-gradient(to right, #a78bfa, #c084fc, #818cf8, #a78bfa);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: textShine 3s linear infinite;
+        }
+
+        .card-instagram { 
+            grid-column: span 2; 
+            background: rgba(20, 20, 20, 0.7);
+            display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px;
+            border-bottom: 2px solid #e1306c; 
+        }
+        .icon-ig { color: #e1306c; font-size: 1.5rem; filter: drop-shadow(0 0 8px rgba(225, 48, 108, 0.4)); }
+
+        .card-whatsapp { 
+            grid-column: span 2; 
+            background: rgba(20, 20, 20, 0.7);
+            display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px;
+            border-bottom: 2px solid #25d366; 
+        }
+        .icon-wa { color: #25d366; font-size: 1.5rem; filter: drop-shadow(0 0 8px rgba(37, 211, 102, 0.4)); }
+
+        .pill-full { 
+            grid-column: span 4; 
+            display: flex; 
+            align-items: center; 
+            justify-content: space-between; 
+            padding: 20px 30px; 
+            border-radius: 100px; 
+            background: rgba(17, 17, 17, 0.8); 
+        }
+
+        .label { font-size: 10px; font-weight: 800; color: #666; text-transform: uppercase; letter-spacing: 0.1em; }
+        .val-text { font-size: 14px; font-weight: 800; letter-spacing: 0.05em; }
+    </style>
+</head>
+<body>
+
+    <div class="bento-grid">
+        <div class="card card-hero">
+            <div class="flex justify-between items-start">
+                <img src="https://files.catbox.moe/17p3zr.jpg" alt="FIKYSVN" class="profile-img">
+            </div>
+            <h1 class="name-title">FIKY STORE</h1>
+            <span class="sub-title">BUY LOGO / BUAT WEB</span>
+            <span class="sub-title">CHAT IG-WA</span>
+        </div>
+
+        <a href="https://whatsapp.com/channel/0029VbCEmayAYlUQ5ELd243m" class="card pill-full" target="_blank">
+            <div class="flex items-center gap-4">
+                <i class="fab fa-whatsapp text-violet-500" style="font-size: 1.2rem;"></i>
+                <span class="val-text">SALURAN WA</span>
+            </div>
+            <i class="fas fa-chevron-right text-zinc-800 text-xs"></i>
+        </a>
+
+        <a href="https://instagram.com/fikysvn" class="card card-instagram" target="_blank">
+            <i class="fab fa-instagram icon-ig"></i>
+            <span class="label">Follow Me</span>
+            <span class="val-text" style="color: #e1306c;">@fikysvn</span>
+        </a>
+
+        <a href="https://wa.me/628XXXXXXXXXX" class="card card-whatsapp" target="_blank">
+            <i class="fab fa-whatsapp icon-wa"></i>
+            <span class="label">Chat Me</span>
+            <span class="val-text" style="color: #25d366;">WhatsApp</span>
+        </a>
+    </div>
+
+</body>
+</html>
